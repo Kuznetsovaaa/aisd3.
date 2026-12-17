@@ -1,9 +1,9 @@
 ﻿#include <iostream>
+
 import sorting;
 import sorting_list;
 import linked_list;
-
-
+import experiments;
 
 int main() {
     std::vector<int> a = { 5, 2, 9, 1, 5, 6 };
@@ -23,6 +23,9 @@ int main() {
     stats s3 = bubble_sort(list);
     std::cout << "Bubble sort (list): comparisons = " << s3.comparison_count
         << ", copies = " << s3.copy_count << "\n";
+
+    std::cout << "\nRunning experiments...\n";
+    run_experiments();
 
     return 0;
 }

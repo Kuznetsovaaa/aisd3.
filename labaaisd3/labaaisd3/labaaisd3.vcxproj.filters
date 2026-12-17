@@ -27,5 +27,8 @@
     <ClCompile Include="sorting_list.cppm">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="experiments.cppm">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

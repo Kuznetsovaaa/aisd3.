@@ -139,6 +139,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="experiments.cppm" />
     <ClCompile Include="labaaisd3.cpp" />
     <ClCompile Include="linked_list.cppm" />
     <ClCompile Include="sorting.cppm" />
