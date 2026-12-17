@@ -18,5 +18,14 @@
     <ClCompile Include="labaaisd3.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="sorting.cppm">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="linked_list.cppm">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="sorting_list.cppm">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

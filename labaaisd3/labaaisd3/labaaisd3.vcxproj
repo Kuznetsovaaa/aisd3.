@@ -140,6 +140,9 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="labaaisd3.cpp" />
+    <ClCompile Include="linked_list.cppm" />
+    <ClCompile Include="sorting.cppm" />
+    <ClCompile Include="sorting_list.cppm" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
